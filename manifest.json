@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "2c22408bf551d648cad456c14499ca7a508e8952",
+  "upstream_revision": "a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6",
   "total_lists": 1565,
   "published_lists": 1559,
   "omitted_lists": 6,
@@ -434,7 +434,7 @@
     },
     "alphabet": {
       "status": "published",
-      "domain_count": 1107,
+      "domain_count": 1124,
       "skipped_regex": 2,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 14
@@ -1498,14 +1498,14 @@
     },
     "category-ai-!cn": {
       "status": "published",
-      "domain_count": 253,
+      "domain_count": 255,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-chat-!cn": {
       "status": "published",
-      "domain_count": 253,
+      "domain_count": 255,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1666,7 +1666,7 @@
     },
     "category-companies": {
       "status": "published",
-      "domain_count": 8614,
+      "domain_count": 8631,
       "skipped_regex": 6,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 52
@@ -1757,7 +1757,7 @@
     },
     "category-education-ru": {
       "status": "published",
-      "domain_count": 21,
+      "domain_count": 22,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1792,7 +1792,7 @@
     },
     "category-entertainment": {
       "status": "published",
-      "domain_count": 2190,
+      "domain_count": 2205,
       "skipped_regex": 10,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 6
@@ -2149,7 +2149,7 @@
     },
     "category-ru": {
       "status": "published",
-      "domain_count": 2463,
+      "domain_count": 2464,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 12
@@ -4193,7 +4193,7 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25886,
+      "domain_count": 25903,
       "skipped_regex": 157,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
@@ -4382,21 +4382,21 @@
     },
     "google": {
       "status": "published",
-      "domain_count": 1097,
+      "domain_count": 1114,
       "skipped_regex": 2,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 14
     },
     "google-deepmind": {
       "status": "published",
-      "domain_count": 61,
+      "domain_count": 63,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "google-gemini": {
       "status": "published",
-      "domain_count": 61,
+      "domain_count": 63,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -10732,7 +10732,7 @@
     },
     "youtube": {
       "status": "published",
-      "domain_count": 178,
+      "domain_count": 193,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 1

@@ -1,8 +1,8 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6",
-  "total_lists": 1565,
-  "published_lists": 1559,
+  "upstream_revision": "5343d81a067f804973486eb9986977b298959363",
+  "total_lists": 1566,
+  "published_lists": 1560,
   "omitted_lists": 6,
   "lists": {
     "0x0": {
@@ -1470,21 +1470,21 @@
     },
     "category-ads": {
       "status": "published",
-      "domain_count": 856,
+      "domain_count": 857,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ads-all": {
       "status": "published",
-      "domain_count": 916,
+      "domain_count": 917,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ads-and-telemetry": {
       "status": "published",
-      "domain_count": 899,
+      "domain_count": 900,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1659,7 +1659,7 @@
     },
     "category-communication": {
       "status": "published",
-      "domain_count": 160,
+      "domain_count": 161,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1834,7 +1834,7 @@
     },
     "category-forums": {
       "status": "published",
-      "domain_count": 115,
+      "domain_count": 116,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2205,7 +2205,7 @@
     },
     "category-social-media-!cn": {
       "status": "published",
-      "domain_count": 627,
+      "domain_count": 628,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -4193,7 +4193,7 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25903,
+      "domain_count": 25906,
       "skipped_regex": 157,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
@@ -9283,7 +9283,7 @@
     },
     "telegram": {
       "status": "published",
-      "domain_count": 21,
+      "domain_count": 22,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -9752,7 +9752,7 @@
     },
     "twitter": {
       "status": "published",
-      "domain_count": 24,
+      "domain_count": 25,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -9914,6 +9914,13 @@
     "uu-chat": {
       "status": "published",
       "domain_count": 22,
+      "skipped_regex": 0,
+      "skipped_keyword": 0,
+      "skipped_invalid_or_single_label": 0
+    },
+    "v2ex": {
+      "status": "published",
+      "domain_count": 3,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -10466,7 +10473,7 @@
     },
     "x": {
       "status": "published",
-      "domain_count": 29,
+      "domain_count": 30,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0

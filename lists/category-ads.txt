@@ -89,12 +89,15 @@ adpm.app.qq.com
 ads-api-o.api.leiniao.com
 ads-api-t.my7v.com
 ads-api.duolingo.com
+ads-api.tiktok.com
+ads-api.twitter.com
 ads-gate.wildberries.ru
 ads-img.mozilla.org
 ads-integration.rustore.ru
 ads-media.wildberries.ru
 ads-o.res.leiniao.com
 ads-pixiv.net
+ads-sg.tiktok.com
 ads-twitter.com
 ads-union.jd.com
 ads-uo.api.leiniao.com
@@ -111,6 +114,7 @@ ads.sber.ru
 ads.service.kugou.com
 ads.sina.com
 ads.sohu.com
+ads.tiktok.com
 ads.trafficjunky.net
 ads.uc.cn
 ads.union.jd.com
@@ -222,7 +226,6 @@ analytics.cloud.unity3d.com
 analytics.facebook.com
 analytics.google.com
 analytics.mobile.yandex.net
-analytics.tiktok.com
 analytics.umetrip.com
 analytics.vk.com
 analytics.vk.ru
@@ -265,7 +268,6 @@ appmetrica.yandex.com
 appmetrica.yandex.net
 appmetrica.yandex.ru
 appmetrica.yango.com
-appsflyersdk.com
 apptracer.ru
 ar.umeng.com
 ark.letv.com
@@ -739,7 +741,6 @@ stacks.vk-portal.net
 stat.m.jd.com
 stat.y.qq.com
 stat.youku.com
-static.hotjar.com
 static.javhd.com
 static.sensorsdata.cn
 statis.api.3g.youku.com

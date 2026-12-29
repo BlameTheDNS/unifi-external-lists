@@ -57,7 +57,10 @@ activision.com
 activisionblizzard.com
 activisionblizzardmedia.com
 adeventtracker.spotify.com
+ads-api.tiktok.com
 ads-pixiv.net
+ads-sg.tiktok.com
+ads.tiktok.com
 ads.youtube.com
 adstudio-assets.scdn.co
 adventuresbydisney.com
@@ -95,6 +98,7 @@ amp-api-edge.media.apple.com
 amp-api-edge.music.apple.com
 amp-api.music.apple.com
 amp-api.podcasts.apple.com
+analytics-sg.tiktok.com
 analytics.tiktok.com
 angelbeats.jp
 anigema.jp

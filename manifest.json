@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "37a5d6a1fe1febf4ca253f976683826b96756f0a",
+  "upstream_revision": "4cd51a28285acfbbc095d6e1d92dd625b9e365f0",
   "total_lists": 1570,
   "published_lists": 1564,
   "omitted_lists": 6,
@@ -1351,7 +1351,7 @@
     },
     "bytedance": {
       "status": "published",
-      "domain_count": 966,
+      "domain_count": 970,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1470,21 +1470,21 @@
     },
     "category-ads": {
       "status": "published",
-      "domain_count": 857,
+      "domain_count": 858,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ads-all": {
       "status": "published",
-      "domain_count": 917,
+      "domain_count": 904,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ads-and-telemetry": {
       "status": "published",
-      "domain_count": 898,
+      "domain_count": 924,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1645,7 +1645,7 @@
     },
     "category-cn-expat": {
       "status": "published",
-      "domain_count": 389,
+      "domain_count": 393,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1701,7 +1701,7 @@
     },
     "category-dev": {
       "status": "published",
-      "domain_count": 722,
+      "domain_count": 724,
       "skipped_regex": 2,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 2
@@ -1792,7 +1792,7 @@
     },
     "category-entertainment": {
       "status": "published",
-      "domain_count": 2208,
+      "domain_count": 2212,
       "skipped_regex": 10,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 6
@@ -2205,7 +2205,7 @@
     },
     "category-social-media-!cn": {
       "status": "published",
-      "domain_count": 630,
+      "domain_count": 631,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2261,7 +2261,7 @@
     },
     "category-telemetry": {
       "status": "published",
-      "domain_count": 239,
+      "domain_count": 264,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -4193,7 +4193,7 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25893,
+      "domain_count": 25900,
       "skipped_regex": 158,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
@@ -9514,7 +9514,7 @@
     },
     "tiktok": {
       "status": "published",
-      "domain_count": 40,
+      "domain_count": 44,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -9773,7 +9773,7 @@
     },
     "twitter": {
       "status": "published",
-      "domain_count": 25,
+      "domain_count": 26,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -10459,7 +10459,7 @@
     },
     "wordpress": {
       "status": "published",
-      "domain_count": 10,
+      "domain_count": 12,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -10494,7 +10494,7 @@
     },
     "x": {
       "status": "published",
-      "domain_count": 30,
+      "domain_count": 31,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0

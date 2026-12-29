@@ -1410,6 +1410,7 @@ alienware.ro
 alienware.se
 alienware.us
 alive-project.com
+alive.bar
 aliveipc.com
 aliveitsm.com
 aliveprofiler.com
@@ -2318,6 +2319,7 @@ applexpo.net
 applezh.com
 applf.com
 applfe.com
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applle.com
@@ -6352,7 +6354,6 @@ db.tt
 dba.dk
 dbmoscow.ru
 dbo-dengi.online
-dc.applicationinsights.azure.com
 dc.services.visualstudio.com
 dc1-cert.ksn.kaspersky-labs.com
 dc1-file.ksn.kaspersky-labs.com
@@ -6715,6 +6716,7 @@ devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
 deviantart.com
 deviantart.net
 deviantclip.com
+device-config.pcms.apple.com
 device-manager.us
 devilsfilm.com
 devimages-cdn.apple.com
@@ -10145,6 +10147,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 google-syndication.com
 google.ad
 google.ae
+google.ai
 google.al
 google.am
 google.as
@@ -12077,7 +12080,6 @@ imtagram.com
 imtintl.com
 imzog.com
 in-bank.ru
-in.applicationinsights.azure.com
 inaporn.com
 inappcheck-cn.itunes-apple.com.akadns.net
 inappcheck-lb.itunes-apple.com.akadns.net
@@ -12243,6 +12245,7 @@ instawank.com
 instgram.com
 instituteofwar.org
 insuyo.xyz
+int-azure-api.net
 intagram.com
 intagrm.com
 intc.com
@@ -13842,7 +13845,6 @@ liuhefabu.club
 liv.ac.uk
 live-patreon-marketing.pantheonsite.io
 live-video.net
-live.applicationinsights.azure.com
 live.com
 live.com.au
 live.eu
@@ -15930,6 +15932,7 @@ namemybeats.com
 namethatporn.com
 namethatpornad.com
 nan-net.com
+nano.org
 nantobank.co.jp
 naoconto.com
 napiszex.com
@@ -18596,26 +18599,6 @@ product.co.jp
 product.gmo
 production-copilot-host-westus.webpubsub.azure.com
 production-openaicom-storage.azureedge.net
-productionresultssa0.blob.core.windows.net
-productionresultssa1.blob.core.windows.net
-productionresultssa10.blob.core.windows.net
-productionresultssa11.blob.core.windows.net
-productionresultssa12.blob.core.windows.net
-productionresultssa13.blob.core.windows.net
-productionresultssa14.blob.core.windows.net
-productionresultssa15.blob.core.windows.net
-productionresultssa16.blob.core.windows.net
-productionresultssa17.blob.core.windows.net
-productionresultssa18.blob.core.windows.net
-productionresultssa19.blob.core.windows.net
-productionresultssa2.blob.core.windows.net
-productionresultssa3.blob.core.windows.net
-productionresultssa4.blob.core.windows.net
-productionresultssa5.blob.core.windows.net
-productionresultssa6.blob.core.windows.net
-productionresultssa7.blob.core.windows.net
-productionresultssa8.blob.core.windows.net
-productionresultssa9.blob.core.windows.net
 prodvizhenie-adv.ozon.ru
 profilemaster.com
 profreeporno.com
@@ -19186,6 +19169,7 @@ registeridm.com
 registry.gitlab.com
 registry.google
 registry.k8s.io
+regprivate.ru
 reiporno.com
 reklama.mail.ru
 relap.mail.ru
@@ -21105,6 +21089,7 @@ starlink.com
 starott.com
 starp2p.com
 starplus.com
+starrails.com
 starship-ent.com
 starsze.icu
 start.com
@@ -22825,6 +22810,7 @@ usvimosquito.com
 usvimosquitoproject.com
 ut1-wwv.nist.gov
 utdstc.com
+utopia.cool
 uts-api.itunes.apple.com
 uug22.com
 uug23.com
@@ -24207,6 +24193,7 @@ willyporn.com
 wimpmusic.com
 windbg.download.prss.microsoft.com
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl

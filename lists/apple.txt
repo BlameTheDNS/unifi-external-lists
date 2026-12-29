@@ -886,6 +886,7 @@ desktopmovies.org
 developer-advisor.com
 developer.apple.com
 developerservices2.apple.com
+device-config.pcms.apple.com
 device-manager.us
 devimages-cdn.apple.com
 devstreaming-cdn.apple.com

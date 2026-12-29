@@ -34,6 +34,7 @@ api.amplitude.com
 api.eu.amplitude.com
 api2.amplitude.com
 apilog-web.acfun.cn
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applogcdn.com
@@ -85,7 +86,6 @@ dc-o.api.leiniao.com
 dc-t.api.leiniao.com
 dc-uo.api.leiniao.com
 dc-ut.api.leiniao.com
-dc.applicationinsights.azure.com
 dc.services.visualstudio.com
 disney.my.sentry.io
 dualstack-logs.amap.com
@@ -107,13 +107,11 @@ h-adashx.ut.youku.com
 h-adashx4yt.ut.taobao.com
 htrace.wetvinfo.com
 ifacelog.iqiyi.com
-in.applicationinsights.azure.com
 incoming-telemetry.thunderbird.net
 incoming.telemetry.mozilla.org
 insights-collector.gog.com
 lab.amplitude.com
 lab.eu.amplitude.com
-live.applicationinsights.azure.com
 log-sdk.gifshow.com
 log-upload-os.hoyoverse.com
 log-upload.mihoyo.com

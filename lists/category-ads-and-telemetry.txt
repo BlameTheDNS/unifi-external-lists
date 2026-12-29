@@ -262,6 +262,7 @@ app-analytics-services.com
 app-measurement-cn.com
 app-measurement.com
 apple.www.letv.com
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applogcdn.com
@@ -380,7 +381,6 @@ dc-o.api.leiniao.com
 dc-t.api.leiniao.com
 dc-uo.api.leiniao.com
 dc-ut.api.leiniao.com
-dc.applicationinsights.azure.com
 dc.letv.com
 dc.services.visualstudio.com
 decide.mixpanel.com
@@ -505,7 +505,6 @@ imglnkd.com
 imgstat.baidu.com
 imp.go.sohu.com
 impact-ad.jp
-in.applicationinsights.azure.com
 incoming-telemetry.thunderbird.net
 incoming.telemetry.mozilla.org
 informer.yandex.ru
@@ -537,7 +536,6 @@ lab.eu.amplitude.com
 ladsp.com
 leanplum.com
 lianmeng.360.cn
-live.applicationinsights.azure.com
 log-sdk.gifshow.com
 log-upload-os.hoyoverse.com
 log-upload.mihoyo.com

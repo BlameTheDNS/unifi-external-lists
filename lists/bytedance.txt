@@ -226,7 +226,9 @@ cache4ever.com
 cache666.com
 capcut.cn
 capcut.com
+capcutapi.com
 capcutcdn-us.com
+capcutstatic.com
 cdnbuild.com
 cdnbuild.net
 cdndns1.com
@@ -276,6 +278,7 @@ dongchedi.com
 dongchediapp.com
 doubao-dev.com
 doubao.com
+doubao.link
 doubaoapps.com
 doubaocdn.com
 doubo03.com

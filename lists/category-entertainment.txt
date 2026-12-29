@@ -1639,6 +1639,7 @@ starfox.com
 stargazer-games.com
 starott.com
 starplus.com
+starrails.com
 start.ru
 starwars.com
 starwarsbattlefront.com
@@ -1698,6 +1699,8 @@ streamingaudio.itunes.apple.com
 streamingdisney.net
 su.itunes.apple.com
 subscene.com
+suno.ai
+suno.com
 supercell.com
 supercell.helpshift.com
 supercell.net

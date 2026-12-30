@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "4cd51a28285acfbbc095d6e1d92dd625b9e365f0",
+  "upstream_revision": "365e53a8a2b1785bcd0f283f313d48f47a323276",
   "total_lists": 1570,
   "published_lists": 1564,
   "omitted_lists": 6,
@@ -1582,7 +1582,7 @@
     },
     "category-bank-ru": {
       "status": "published",
-      "domain_count": 362,
+      "domain_count": 363,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1792,7 +1792,7 @@
     },
     "category-entertainment": {
       "status": "published",
-      "domain_count": 2212,
+      "domain_count": 2213,
       "skipped_regex": 10,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 6
@@ -1813,7 +1813,7 @@
     },
     "category-finance": {
       "status": "published",
-      "domain_count": 1275,
+      "domain_count": 1276,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 2
@@ -2149,7 +2149,7 @@
     },
     "category-ru": {
       "status": "published",
-      "domain_count": 2476,
+      "domain_count": 2477,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 12
@@ -4193,7 +4193,7 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25900,
+      "domain_count": 25902,
       "skipped_regex": 158,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
@@ -4613,7 +4613,7 @@
     },
     "hbo": {
       "status": "published",
-      "domain_count": 64,
+      "domain_count": 65,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 1
@@ -10662,7 +10662,7 @@
     },
     "yadro": {
       "status": "published",
-      "domain_count": 3,
+      "domain_count": 2,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0

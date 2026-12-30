@@ -259,6 +259,7 @@ adsadvisor.io
 adsapp.dahlmessenger.com
 adsapp.stage.telega.info
 adsapp.telega.info
+adsbygoogle.com
 adsdk.yandex.ru
 adsense.com
 adsensecustomsearchads.com
@@ -3951,6 +3952,7 @@ googlefiber.com
 googlefiber.net
 googlefinland.com
 googleflights-cn.net
+googlegroups.com
 googlemail.com
 googlemaps.com
 googleoptimize-cn.com

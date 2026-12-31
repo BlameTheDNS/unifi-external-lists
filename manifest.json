@@ -1,8 +1,8 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "eb1a975c2602c0a031879c6754dd9b9fcaf99106",
-  "total_lists": 1570,
-  "published_lists": 1564,
+  "upstream_revision": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+  "total_lists": 1573,
+  "published_lists": 1567,
   "omitted_lists": 6,
   "lists": {
     "0x0": {
@@ -959,7 +959,7 @@
     },
     "beisen": {
       "status": "published",
-      "domain_count": 8,
+      "domain_count": 9,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1547,14 +1547,14 @@
     },
     "category-automobile-cn": {
       "status": "published",
-      "domain_count": 52,
+      "domain_count": 72,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-bank-cn": {
       "status": "published",
-      "domain_count": 137,
+      "domain_count": 145,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 3
@@ -1582,7 +1582,7 @@
     },
     "category-bank-ru": {
       "status": "published",
-      "domain_count": 363,
+      "domain_count": 364,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1645,7 +1645,7 @@
     },
     "category-cn-expat": {
       "status": "published",
-      "domain_count": 393,
+      "domain_count": 394,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1708,14 +1708,14 @@
     },
     "category-dev-cn": {
       "status": "published",
-      "domain_count": 150,
+      "domain_count": 154,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-documents-cn": {
       "status": "published",
-      "domain_count": 23,
+      "domain_count": 26,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1743,7 +1743,7 @@
     },
     "category-education-cn": {
       "status": "published",
-      "domain_count": 214,
+      "domain_count": 222,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1785,7 +1785,7 @@
     },
     "category-enterprise-query-platform-cn": {
       "status": "published",
-      "domain_count": 13,
+      "domain_count": 15,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1799,7 +1799,7 @@
     },
     "category-entertainment-cn": {
       "status": "published",
-      "domain_count": 979,
+      "domain_count": 982,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1813,7 +1813,7 @@
     },
     "category-finance": {
       "status": "published",
-      "domain_count": 1276,
+      "domain_count": 1277,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 2
@@ -1869,7 +1869,7 @@
     },
     "category-games": {
       "status": "published",
-      "domain_count": 1221,
+      "domain_count": 1223,
       "skipped_regex": 4,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 2
@@ -1883,7 +1883,7 @@
     },
     "category-games-cn": {
       "status": "published",
-      "domain_count": 312,
+      "domain_count": 314,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1960,7 +1960,7 @@
     },
     "category-media-cn": {
       "status": "published",
-      "domain_count": 463,
+      "domain_count": 487,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 1
@@ -2149,7 +2149,7 @@
     },
     "category-ru": {
       "status": "published",
-      "domain_count": 2477,
+      "domain_count": 2478,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 12
@@ -2212,7 +2212,7 @@
     },
     "category-social-media-cn": {
       "status": "published",
-      "domain_count": 114,
+      "domain_count": 115,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 3
@@ -2541,7 +2541,7 @@
     },
     "citic": {
       "status": "published",
-      "domain_count": 15,
+      "domain_count": 17,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 2
@@ -2667,7 +2667,7 @@
     },
     "cn": {
       "status": "published",
-      "domain_count": 8688,
+      "domain_count": 8836,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 48
@@ -2919,7 +2919,7 @@
     },
     "ctrip": {
       "status": "published",
-      "domain_count": 46,
+      "domain_count": 47,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -3143,7 +3143,7 @@
     },
     "didi": {
       "status": "published",
-      "domain_count": 12,
+      "domain_count": 13,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -4193,14 +4193,14 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25909,
+      "domain_count": 25910,
       "skipped_regex": 158,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
     },
     "geolocation-cn": {
       "status": "published",
-      "domain_count": 8688,
+      "domain_count": 8836,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 17
@@ -5068,7 +5068,7 @@
     },
     "iflytek": {
       "status": "published",
-      "domain_count": 11,
+      "domain_count": 23,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -5622,6 +5622,13 @@
     "kindle4rss": {
       "status": "published",
       "domain_count": 1,
+      "skipped_regex": 0,
+      "skipped_keyword": 0,
+      "skipped_invalid_or_single_label": 0
+    },
+    "kingdee": {
+      "status": "published",
+      "domain_count": 14,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -6371,7 +6378,7 @@
     },
     "meituan": {
       "status": "published",
-      "domain_count": 19,
+      "domain_count": 21,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -6946,6 +6953,13 @@
     "nexusmods": {
       "status": "published",
       "domain_count": 2,
+      "skipped_regex": 0,
+      "skipped_keyword": 0,
+      "skipped_invalid_or_single_label": 0
+    },
+    "nfnews": {
+      "status": "published",
+      "domain_count": 7,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -8576,7 +8590,7 @@
     },
     "sina": {
       "status": "published",
-      "domain_count": 55,
+      "domain_count": 56,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 3
@@ -9241,7 +9255,7 @@
     },
     "tbank-ru": {
       "status": "published",
-      "domain_count": 114,
+      "domain_count": 115,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -9325,7 +9339,7 @@
     },
     "tencent": {
       "status": "published",
-      "domain_count": 708,
+      "domain_count": 714,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -10571,7 +10585,7 @@
     },
     "xiaomi": {
       "status": "published",
-      "domain_count": 77,
+      "domain_count": 80,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -10614,6 +10628,13 @@
     "xingrz": {
       "status": "published",
       "domain_count": 1,
+      "skipped_regex": 0,
+      "skipped_keyword": 0,
+      "skipped_invalid_or_single_label": 0
+    },
+    "xinhua": {
+      "status": "published",
+      "domain_count": 9,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0

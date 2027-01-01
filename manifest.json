@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+  "upstream_revision": "6b562c47662274fd1c274e0ff6add469d31e3d14",
   "total_lists": 1573,
   "published_lists": 1567,
   "omitted_lists": 6,
@@ -1582,7 +1582,7 @@
     },
     "category-bank-ru": {
       "status": "published",
-      "domain_count": 364,
+      "domain_count": 366,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1813,7 +1813,7 @@
     },
     "category-finance": {
       "status": "published",
-      "domain_count": 1277,
+      "domain_count": 1279,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 2
@@ -2128,7 +2128,7 @@
     },
     "category-public-tracker": {
       "status": "published",
-      "domain_count": 269,
+      "domain_count": 270,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2149,7 +2149,7 @@
     },
     "category-ru": {
       "status": "published",
-      "domain_count": 2478,
+      "domain_count": 2480,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 12
@@ -4193,7 +4193,7 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25910,
+      "domain_count": 25912,
       "skipped_regex": 158,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73

@@ -1345,6 +1345,7 @@ alexa.com
 alexafund.cn
 alexafund.com.cn
 alexanderstreet.com
+alfa.fp.f6.security
 alfa.me
 alfabank.ru
 alfabank.sale
@@ -23807,6 +23808,7 @@ vsphere.net
 vtb-direct.com
 vtb-grants.fut.ru
 vtb.com
+vtb.fp.f6.security
 vtb.ru
 vtbbo.ru
 vtbglobalperspectives.com
